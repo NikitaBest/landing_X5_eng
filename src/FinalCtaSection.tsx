@@ -35,11 +35,13 @@ function FinalCtaSection({ onOpenScanModal }: FinalCtaSectionProps) {
         />
 
         <h2 className="final-cta__title">
-          Ваш <span className="final-cta__title-accent">персональный рацион</span> по одному <br />
-          <span>взгляду в камеру смартфона</span>
+          Your <span className="final-cta__title-accent">personal nutrition plan</span> from one <br />
+          <span>look into your smartphone camera</span>
         </h2>
 
-        <p className="final-cta__subtitle">ИИ проанализирует 20+ показателей здоровья и соберет рацион питания за 60 секунд.</p>
+        <p className="final-cta__subtitle">
+          AI analyzes 20+ health indicators and creates your nutrition plan in 60 seconds.
+        </p>
 
         <Button
           className="final-cta__button"
@@ -49,13 +51,13 @@ function FinalCtaSection({ onOpenScanModal }: FinalCtaSectionProps) {
           type="button"
           onClick={onOpenScanModal}
         >
-          Пройти чекап
+          Start checkup
         </Button>
 
         <div className="final-cta__meta">
-          <span>60 сек</span>
-          <span>Только на мобильном устройстве</span>
-          <span>Без регистрации</span>
+          <span>60 sec</span>
+          <span>Mobile only</span>
+          <span>No registration</span>
         </div>
       </div>
     </section>

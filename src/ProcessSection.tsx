@@ -31,10 +31,10 @@ function ProcessSection() {
     >
       <div className="section process__inner">
         <h2 className="process__title">
-        От состояния вашего здоровья <span className="process__title-accent">к рациону</span>
+          From your current health <span className="process__title-accent">to your nutrition plan</span>
         </h2>
         <p className="process__subtitle">
-          Всего 3 шага — и вы получаете рацион, подобранный под ваши задачи и состояние
+          Just 3 steps to get a nutrition plan tailored to your goals and condition
         </p>
 
         <div className="process__grid">
@@ -42,9 +42,9 @@ function ProcessSection() {
             <span className="process-card__icon" aria-hidden="true">
               <img src="/bloc2-1.svg" alt="" loading="lazy" decoding="async" />
             </span>
-            <h3>Пройдите чекап</h3>
-            <p>Наведите селфи-камеру - всё остальное сделает ИИ.</p>
-            <span className="process-card__badge">За 60 секунд</span>
+            <h3>Complete a checkup</h3>
+            <p>Point your selfie camera - AI handles the rest.</p>
+            <span className="process-card__badge">In 60 seconds</span>
           </article>
 
           <span className="process__arrow process-card--reveal process-card--d2" aria-hidden="true">
@@ -55,9 +55,9 @@ function ProcessSection() {
             <span className="process-card__icon" aria-hidden="true">
               <img src="/bloc2-2.svg" alt="" loading="lazy" decoding="async" />
             </span>
-            <h3>Состояние здоровья</h3>
-            <p>Узнайте 20+ биомаркеров и что именно влияет на состояние вашего организма.</p>
-            <span className="process-card__badge">20+ биомаркеров</span>
+            <h3>Health status</h3>
+            <p>See 20+ biomarkers and understand what affects your body right now.</p>
+            <span className="process-card__badge">20+ biomarkers</span>
           </article>
 
           <span className="process__arrow process-card--reveal process-card--d4" aria-hidden="true">
@@ -68,9 +68,9 @@ function ProcessSection() {
             <span className="process-card__icon" aria-hidden="true">
               <img src="/bloc2-3.svg" alt="" loading="lazy" decoding="async" />
             </span>
-            <h3>Ваш рацион готов</h3>
-            <p>Подобран с учётом вашего состояния для улучшения самочувствия и снижения рисков здоровья.</p>
-            <span className="process-card__badge">На 7 дней</span>
+            <h3>Your plan is ready</h3>
+            <p>Built around your condition to improve wellbeing and reduce health risks.</p>
+            <span className="process-card__badge">For 7 days</span>
           </article>
         </div>
       </div>

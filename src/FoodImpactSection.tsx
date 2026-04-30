@@ -32,10 +32,10 @@ function FoodImpactSection() {
     >
       <div className="section food-impact__inner">
         <h2 className="food-impact__title food-impact__anim food-impact__anim--d1">
-          Как еда <span className="food-impact__title-accent">влияет на вас</span>
+          How food <span className="food-impact__title-accent">affects you</span>
         </h2>
         <p className="food-impact__subtitle food-impact__anim food-impact__anim--d2">
-         Рацион формируется так, чтобы улучшить показатели, достигнуть целей и снизить риски 
+          Your plan is designed to improve your metrics, reach your goals, and lower risks
         </p>
 
         <div className="food-impact__scene-wrap">
@@ -43,7 +43,7 @@ function FoodImpactSection() {
             <img
               className="food-impact__plate food-impact__anim food-impact__anim--d4"
               src="/Tarelka.png"
-              alt="Тост с авокадо и яйцом"
+              alt="Avocado and egg toast"
               loading="lazy"
               decoding="async"
             />
@@ -73,9 +73,9 @@ function FoodImpactSection() {
               decoding="async"
             />
             <div className="food-impact__nutrition food-impact__anim food-impact__anim--d7">
-              <h3>Пищевая ценность</h3>
+              <h3>Nutrition facts</h3>
               <p className="food-impact__kcal">
-                <strong>280</strong> ккал
+                <strong>280</strong> kcal
               </p>
               <div className="food-impact__bars" aria-hidden="true">
                 <span className="food-impact__bar food-impact__bar--protein"></span>
@@ -85,15 +85,15 @@ function FoodImpactSection() {
               <div className="food-impact__meta">
                 <span>
                   <i className="food-impact__dot food-impact__dot--protein"></i>
-                  Белки 12г
+                  Protein 12g
                 </span>
                 <span>
                   <i className="food-impact__dot food-impact__dot--fat"></i>
-                  Жиры 18г
+                  Fat 18g
                 </span>
                 <span>
                   <i className="food-impact__dot food-impact__dot--carbs"></i>
-                  Углев. 45г
+                  Carbs 45g
                 </span>
               </div>
             </div>
@@ -106,8 +106,8 @@ function FoodImpactSection() {
               decoding="async"
             />
             <div className="food-impact__toast-tag food-impact__anim food-impact__anim--d5">
-              <h3>Тост с авокадо и яйцом</h3>
-              <p>Медленные углеводы, стабильный сахар</p>
+              <h3>Avocado and egg toast</h3>
+              <p>Slow carbs, stable blood sugar</p>
             </div>
 
             <img
@@ -136,8 +136,8 @@ function FoodImpactSection() {
             />
 
             <div className="food-impact__ingredients food-impact__anim food-impact__anim--d6">
-              <h3>Состав</h3>
-              <p>Хлеб цельнозерновой, авокадо, яйцо куриное, оливковое масло, соль, перец.</p>
+              <h3>Ingredients</h3>
+              <p>Whole-grain bread, avocado, egg, olive oil, salt, pepper.</p>
             </div>
           </div>
         </div>

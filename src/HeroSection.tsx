@@ -110,15 +110,15 @@ function HeroSection({ onOpenScanModal, onOpenScanModalWeb }: HeroSectionProps) 
       <header className={`topbar ${isMobileMenuOpen ? 'topbar--menu-open' : ''}`}>
         <div className="section topbar__inner">
           <div className="brand">
-            <img className="brand-icon" src="/iconlogj.svg" alt="Логотип NutriScan" />
+            <img className="brand-icon" src="/iconlogj.svg" alt="NutriScan logo" />
             <span className="brand-name">NutriScan</span>
           </div>
-          <nav className="menu" aria-label="Главное меню">
-            <a href="#how-it-works">Как работает</a>
-            <a href="#signals">Технология</a>
+          <nav className="menu" aria-label="Main navigation">
+            <a href="#how-it-works">How it works</a>
+            <a href="#signals">Technology</a>
             <a href="#faq">FAQ</a>
             <Button className="menu-scan-button" type="button" onClick={onOpenScanModalWeb}>
-              Пройти чекап
+              Start checkup
             </Button>
           </nav>
           <button
@@ -127,7 +127,7 @@ function HeroSection({ onOpenScanModal, onOpenScanModalWeb }: HeroSectionProps) 
             onClick={() => setIsMobileMenuOpen((value) => !value)}
             aria-expanded={isMobileMenuOpen}
             aria-controls="mobile-menu"
-            aria-label={isMobileMenuOpen ? 'Закрыть меню' : 'Открыть меню'}
+            aria-label={isMobileMenuOpen ? 'Close menu' : 'Open menu'}
           >
             {isMobileMenuOpen ? '✕' : '☰'}
           </button>
@@ -136,12 +136,12 @@ function HeroSection({ onOpenScanModal, onOpenScanModalWeb }: HeroSectionProps) 
 
       {isMobileMenuOpen ? (
         <div className="mobile-menu" id="mobile-menu">
-          <nav className="mobile-menu-nav" aria-label="Мобильное меню">
+          <nav className="mobile-menu-nav" aria-label="Mobile menu">
             <a href="#how-it-works" onClick={() => setIsMobileMenuOpen(false)}>
-              Как работает
+              How it works
             </a>
             <a href="#signals" onClick={() => setIsMobileMenuOpen(false)}>
-              Технология
+              Technology
             </a>
             <a href="#faq" onClick={() => setIsMobileMenuOpen(false)}>
               FAQ
@@ -152,7 +152,7 @@ function HeroSection({ onOpenScanModal, onOpenScanModalWeb }: HeroSectionProps) 
               onClick={onOpenScanModal}
               startIcon={<img src="/Iconscan.svg" alt="" aria-hidden="true" />}
             >
-              Пройти сканирование
+              Start scanning
             </Button>
           </nav>
         </div>
@@ -161,25 +161,25 @@ function HeroSection({ onOpenScanModal, onOpenScanModalWeb }: HeroSectionProps) 
       <main className="section hero" id="how">
         <div className="hero-content">
           <h1>
-            <span className="text-accent">Индивидуальный рацион</span>
+            <span className="text-accent">Personalized nutrition</span>
             <br />
-            с помощью ИИ
+            with AI support
           </h1>
           <p className="lead">
-            60-секундное селфи-видео{' '}
+            A 60-second selfie video{' '}
             <br className="lead-break" />
-            анализирует состояние организма, ваши цели и подбирает{' '}
+            analyzes your health condition and goals, then creates{' '}
             <br className="lead-break" />
-            персональный рацион питания
+            a personalized nutrition plan
           </p>
           <div className="hero-tags">
             <button className="hero-tag hero-tag--button" type="button" onClick={handleOpenFaqMetrics}>
               <img src="/60.svg" alt="" aria-hidden="true" />
-              20+ показателей здоровья
+              20+ health indicators
             </button>
             <span className="hero-tag">
               <img src="/fon.svg" alt="" aria-hidden="true" />
-              Без установки приложения
+              No app installation required
             </span>
           </div>
           <div className="actions">
@@ -192,7 +192,7 @@ function HeroSection({ onOpenScanModal, onOpenScanModalWeb }: HeroSectionProps) 
               }}
               startIcon={<img src="/Iconcac.svg" alt="" aria-hidden="true" />}
             >
-              Как это работает
+              How it works
             </Button>
             <Button
               variant="secondary"
@@ -201,7 +201,7 @@ function HeroSection({ onOpenScanModal, onOpenScanModalWeb }: HeroSectionProps) 
               onClick={onOpenScanModal}
               startIcon={<img src="/Iconscan-green.svg" alt="" aria-hidden="true" />}
             >
-              Пройти чекап
+              Start checkup
             </Button>
           </div>
         </div>
@@ -213,7 +213,7 @@ function HeroSection({ onOpenScanModal, onOpenScanModalWeb }: HeroSectionProps) 
                   <img src="/iPhone.png" alt="" className="hero-phone__frame" aria-hidden />
                   <div className="hero-phone__screen">
                     {!areSlidesReady ? <div className="hero-phone__loader" aria-hidden="true" /> : null}
-                    <div className="hero-phone__slides" aria-label="Примеры экранов NutriScan в приложении">
+                    <div className="hero-phone__slides" aria-label="Examples of NutriScan app screens">
                       {HERO_SCREEN_SLIDES.map((src, index) => (
                         <img
                           key={src}
@@ -235,31 +235,31 @@ function HeroSection({ onOpenScanModal, onOpenScanModalWeb }: HeroSectionProps) 
                         <span className="hero-bp-card__icon">
                           <img src="/dav.svg" alt="" className="hero-bp-card__icon-img" aria-hidden />
                         </span>
-                        <span className="hero-bp-card__label">Давление</span>
+                        <span className="hero-bp-card__label">Blood pressure</span>
                       </div>
                       <div className="hero-bp-card__value">145/95</div>
-                      <div className="hero-bp-card__badge">Повышено</div>
+                      <div className="hero-bp-card__badge">Elevated</div>
                     </aside>
                     <aside className="hero-heart-card" aria-hidden="true">
-                      <div className="hero-heart-card__title">Возраст сердца</div>
+                      <div className="hero-heart-card__title">Heart age</div>
                       <div className="hero-heart-card__value">48</div>
-                      <div className="hero-heart-card__badge">Требует внимания</div>
+                      <div className="hero-heart-card__badge">Needs attention</div>
                       <div className="hero-heart-card__bar" role="presentation">
                         <span className="hero-heart-card__bar-seg hero-heart-card__bar-seg--low" />
                         <span className="hero-heart-card__bar-seg hero-heart-card__bar-seg--mid" />
                         <span className="hero-heart-card__bar-seg hero-heart-card__bar-seg--high" />
                       </div>
                       <div className="hero-heart-card__scale">
-                        <span>до 30</span>
+                        <span>up to 30</span>
                         <span>31–37</span>
                         <span>37+</span>
                       </div>
                     </aside>
                     <aside className="hero-nutrition-card" aria-hidden="true">
-                      <div className="hero-nutrition-card__title">Пищевая ценность</div>
+                      <div className="hero-nutrition-card__title">Nutrition facts</div>
                       <div className="hero-nutrition-card__calories">
                         <span className="hero-nutrition-card__calories-value">280</span>
-                        <span className="hero-nutrition-card__calories-unit"> ккал</span>
+                        <span className="hero-nutrition-card__calories-unit"> kcal</span>
                       </div>
                       <div className="hero-nutrition-card__bar" role="presentation">
                         <span className="hero-nutrition-card__bar-seg hero-nutrition-card__bar-seg--protein" />
@@ -268,13 +268,13 @@ function HeroSection({ onOpenScanModal, onOpenScanModalWeb }: HeroSectionProps) 
                       </div>
                       <div className="hero-nutrition-card__legend">
                         <span className="hero-nutrition-card__legend-item hero-nutrition-card__legend-item--protein">
-                          Белки 12г
+                          Protein 12g
                         </span>
                         <span className="hero-nutrition-card__legend-item hero-nutrition-card__legend-item--fat">
-                          Жиры 18г
+                          Fat 18g
                         </span>
                         <span className="hero-nutrition-card__legend-item hero-nutrition-card__legend-item--carb">
-                          Углев. 45г
+                          Carbs 45g
                         </span>
                       </div>
                     </aside>

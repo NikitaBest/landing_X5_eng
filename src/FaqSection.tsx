@@ -9,54 +9,54 @@ type FaqItem = {
 
 const FAQ_ITEMS: FaqItem[] = [
   {
-    question: 'Это медицинская диагностика или рекомендации по питанию?',
+    question: 'Is this medical diagnostics or nutrition guidance?',
     answer:
-      'Сервис предназначен не для целей медицинского использования. Анализ состояния организма и формирование персональных рекомендаций по питанию и образу жизни предназначены для личного использования. Мы не ставим медицинский диагноз. За более точными медицинским заключением необходимо обратиться к врачу.',
+      'This service is not intended for medical use. It analyzes your condition and generates personalized nutrition and lifestyle guidance for personal use only. We do not provide medical diagnoses. For medical conclusions, consult a physician.',
   },
   {
-    question: 'Это безопасно для здоровья?',
+    question: 'Is it safe for my health?',
     answer:
-      'Да, это полностью безопасно.\nСканирование происходит с помощью камеры смартфона — без контакта и дополнительного оборудования.',
+      'Yes, it is fully safe.\nScanning is done through your smartphone camera - no contact and no additional equipment.',
   },
   {
-    question: 'Насколько точны результаты?',
+    question: 'How accurate are the results?',
     answer:
-      'Технология основана на анализе микросигналов кровотока (rPPG) и современных алгоритмах обработки данных. Результаты позволяют оценить текущее состояние организма и использовать их для персонализации рекомендаций, в среднем точность сервиса при соблюдении всех условий сканирования выше 90% по всем показателям.',
+      'The technology is based on blood-flow microsignal analysis (rPPG) and modern data processing algorithms. Results help assess your current condition and personalize recommendations. Under proper scanning conditions, average accuracy is over 90% across indicators.',
   },
   {
-    question: 'Как формируется рацион?',
+    question: 'How is the nutrition plan created?',
     answer:
-      'Рацион формируется на основе вашего текущего состояния, выявленных показателей и целей.\nАлгоритм подбирает продукты и блюда, которые помогают поддерживать баланс организма и снижать возможные риски.',
+      'The plan is built from your current condition, detected indicators, and goals.\nThe algorithm selects products and meals that help maintain balance and reduce potential risks.',
   },
   {
-    question: 'Сколько времени занимает сканирование?',
+    question: 'How long does scanning take?',
     answer:
-      'Сканирование занимает около 60 секунд.\nВсё происходит в формате селфи-видео через камеру смартфона.',
+      'Scanning takes about 60 seconds.\nEverything happens as a selfie video through your smartphone camera.',
   },
   {
-    question: 'Мои данные сохраняются?',
+    question: 'Is my data stored?',
     answer:
-      'Мы НЕ собираем биометрию пользователей сервиса, НЕ храним и НЕ передаем фото или видео изображения. Мы обрабатываем и анализируем ТОЛЬКО свойства отраженного света от кожи вашего лица, а эти данные используются ТОЛЬКО для формирования рекомендаций по рациону питания.',
+      'We do NOT collect user biometrics and do NOT store or transfer photo/video images. We process and analyze ONLY reflected light properties from your facial skin, and this data is used ONLY to generate nutrition recommendations.',
   },
   {
-    question: 'Какие требования к устройствам и ПО для сканирования?',
+    question: 'What device and software are required for scanning?',
     answer:
-      'Для сканирования необходимо использовать ТОЛЬКО смартфон с камерой. Сканирование проходит прямо в браузере или приложении. Персональные компьютеры, ноутбуки и планшеты для сканирования НЕ использовать.\n\nДля сканирования поддерживаются следующее ПО:\nIOS (Айфоны) - iOS и Safari версии 16.7 и выше браузеры:\nAndroid - Google Chrome версия 113 и выше\nЕсли версия ПО на вашем смартфоне более ранняя, то необходимо установить рекомендуемые выше версии ПО.',
+      'Use ONLY a smartphone with a camera. Scanning runs directly in a browser or app. Do NOT use desktop computers, laptops, or tablets for scanning.\n\nSupported software:\niOS (iPhone): iOS and Safari 16.7+\nAndroid: Google Chrome 113+\nIf your software is older, please update to the recommended versions above.',
   },
   {
-    question: 'Это бесплатно?',
-    answer: 'Да, это бесплатно для пользователя.',
+    question: 'Is it free?',
+    answer: 'Yes, it is free for users.',
   },
   {
     id: 'metrics',
-    question: 'Какие показатели здоровья мы определяем?',
+    question: 'Which health indicators do we detect?',
     answer:
-      'Мы анализируем более 20 физиологических показателей организма на основе сигналов вашего тела, полученных через камеру телефона.\n\nОсновные показатели, которые вы увидите в результате:\n • Частота пульса и дыхания\n • Артериальное давление (систолическое и диастолическое)\n • Индекс стресса Баевского\n • Биологический возраст сердца\n • Кардиальная нагрузка\n • Риск сердечно-сосудистых состояний\n\nПоказатели с числовыми значениями:\n • Гемоглобин\n • Гликированный гемоглобин (HbA1c)\n\nОценка рисков по ключевым параметрам:\n • Уровень холестерина\n • Глюкоза натощак\n • Риск низкого гемоглобина\n\nДополнительные расчётные метрики:\n • Среднее артериальная и пульсовое давление\n • Коэффициент пульс/дыхание (PRQ)\n\nИИ определяет и использует десятки дополнительных параметров (например, SDNN, RRI и другие), которые повышают точность расчётов.\n\nВы видите только понятные показатели — вся сложная аналитика работает "под капотом".',
+      'We analyze 20+ physiological indicators based on body signals captured through your phone camera.\n\nKey indicators in your results:\n • Pulse and breathing rate\n • Blood pressure (systolic and diastolic)\n • Baevsky stress index\n • Biological heart age\n • Cardiac load\n • Cardiovascular risk level\n\nIndicators with numeric values:\n • Hemoglobin\n • Glycated hemoglobin (HbA1c)\n\nRisk assessment for key parameters:\n • Cholesterol level\n • Fasting glucose\n • Low hemoglobin risk\n\nAdditional calculated metrics:\n • Mean arterial and pulse pressure\n • Pulse/respiration quotient (PRQ)\n\nAI also uses dozens of additional parameters (including SDNN, RRI, and others) to improve accuracy.\n\nYou only see clear, understandable indicators - complex analytics work behind the scenes.',
   },
   {
-    question: 'Почему это работает через камеру?',
+    question: 'Why does it work through the camera?',
     answer:
-      'Технология основана на дистанционной фотоплетизмографии (rPPG) — методе, который анализирует микропульсации кровотока по изменениям отражения света от поверхности кожи. Камера фиксирует эти незаметные глазу сигналы, а ИИ алгоритм обрабатывает их и определяет состояние организма. Примеры использования метода фотоплетизмографии (PPG) в повседневной жизни - это фитнес-браслеты, умные часы и кольца.',
+      'The technology is based on remote photoplethysmography (rPPG), a method that analyzes blood-flow micro-pulsations by tracking changes in reflected light from the skin surface. The camera captures these subtle signals, and AI processes them to estimate your condition. Everyday examples of PPG include fitness bands, smartwatches, and rings.',
   },
 ]
 
@@ -84,7 +84,7 @@ function FaqSection() {
   return (
     <section className="faq" id="faq">
       <div className="section faq__inner">
-        <h2 className="faq__title">Часто задаваемые вопросы</h2>
+        <h2 className="faq__title">Frequently asked questions</h2>
 
         <div className="faq__grid">
           {FAQ_ITEMS.map((item, index) => {

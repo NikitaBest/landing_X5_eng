@@ -7,7 +7,7 @@ function SignalsSection() {
         <div className="signals__media">
           <img
             src="/bloc5.png"
-            alt="Сканирование микросигналов лица"
+            alt="Facial microsignal scanning"
             loading="lazy"
             decoding="async"
           />
@@ -16,13 +16,15 @@ function SignalsSection() {
         <div className="signals__content">
           <div className="signals__intro">
             <h2>
-              ИИ видит то, что
+              AI sees what
               <br />
-              <span>не видит глаз</span>
+              <span>the eye cannot see</span>
             </h2>
 
             <p className="signals__lead">
-            Камера считывает микросигналы и отражение света от поверхности кожи лица, фиксирует колебания и свойства крови в сосудах - метод фотоплетизмографии (rPPG). Далее ИИ анализирует эти микросигналы и превращает их в данные о состоянии вашего здоровья.
+              The camera reads microsignals and light reflection from facial skin, capturing blood flow
+              fluctuations and vessel properties with remote photoplethysmography (rPPG). AI then analyzes
+              these signals and turns them into insights about your health condition.
             </p>
           </div>
 
@@ -32,9 +34,10 @@ function SignalsSection() {
                 <img src="/bloc5-1.svg" alt="" loading="lazy" decoding="async" />
               </span>
               <div>
-                <h3>Научно подтверждённый метод</h3>
+                <h3>Scientifically validated method</h3>
                 <p>
-                Метод фотоплетизмографии, применяемый в медицине и носимых устройствах ("умные" часы, кольца и браслеты), теперь работает через камеру смартфона
+                  Photoplethysmography, already used in medicine and wearables (smartwatches, rings, and
+                  bracelets), now works through your smartphone camera.
                 </p>
               </div>
             </article>
@@ -44,9 +47,10 @@ function SignalsSection() {
                 <img src="/bloc5-2.svg" alt="" loading="lazy" decoding="async" />
               </span>
               <div>
-                <h3>Персонализация</h3>
+                <h3>Personalization</h3>
                 <p>
-                Алгоритм анализирует и строит модель  профиля и состояния именно вашего организма, а не выдаёт одинаковые советы всем
+                  The algorithm builds a model of your specific profile and condition instead of giving
+                  identical advice to everyone.
                 </p>
               </div>
             </article>
@@ -56,9 +60,10 @@ function SignalsSection() {
                 <img src="/bloc5-3.svg" alt="" loading="lazy" decoding="async" />
               </span>
               <div>
-                <h3>Рекомендации ≠ диагноз</h3>
+                <h3>Recommendations ≠ diagnosis</h3>
                 <p>
-                Вы получаете индивидуальные рекомендации по питанию на основе состояния организма, но без медицинского заключения и установления диагноза
+                  You receive personalized nutrition recommendations based on your condition, without a
+                  medical conclusion or diagnosis.
                 </p>
               </div>
             </article>

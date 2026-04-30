@@ -6,17 +6,16 @@ function NutritionistSection() {
       <div className="section nutritionist__inner">
         <div className="nutritionist__content">
           <h2 className="nutritionist__title">
-            <span className="nutritionist__title-line">ИИ-алгоритмы, обученные</span>{' '}
-            <span className="nutritionist__title-accent">нутрициологом</span>
+            <span className="nutritionist__title-line">AI algorithms trained by a</span>{' '}
+            <span className="nutritionist__title-accent">nutrition expert</span>
           </h2>
 
           <p className="nutritionist__subtitle">
-            В основе подбора питания лежит продвинутая LLM-модель. Мы обучили нейросеть на огромном
-            массиве данных о состоянии здоровья человека, чтобы анализировать ваши биомаркеры с
-            точностью консилиума врачей-нутрициологов.
+            An advanced LLM powers our nutrition recommendations. We trained it on a large health dataset
+            to analyze your biomarkers with expert-level precision.
           </p>
 
-          <figure className="nutritionist__quote" aria-label="Цитата специалиста">
+          <figure className="nutritionist__quote" aria-label="Expert quote">
             <img
               className="nutritionist__quote-mark"
               src="/gridicons_quote.svg"
@@ -27,9 +26,8 @@ function NutritionistSection() {
             />
 
             <blockquote className="nutritionist__quote-text">
-              Моя задача — гарантировать, что алгоритмы интерпретируют ваши результаты сканирования с
-              высокой точностью, и учитывает миллионы связей в организме, создавая на 100% ваш личный
-              рацион.
+              My goal is to ensure the algorithms interpret your scan results with high accuracy and account
+              for millions of biological connections to create a truly personal nutrition plan.
             </blockquote>
 
             <figcaption className="nutritionist__person">
@@ -42,10 +40,10 @@ function NutritionistSection() {
                 decoding="async"
               />
               <div className="nutritionist__person-meta">
-                <div className="nutritionist__person-name">Наталья Кузнецова</div>
-                <div className="nutritionist__person-role">Клинический нутрициолог,</div>
+                <div className="nutritionist__person-name">Natalia Kuznetsova</div>
+                <div className="nutritionist__person-role">Clinical nutritionist,</div>
                 <div className="nutritionist__person-role nutritionist__person-role--accent">
-                медицинский эдвайзер проекта
+                  project medical advisor
                 </div>
               </div>
             </figcaption>

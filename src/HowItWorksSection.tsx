@@ -20,12 +20,12 @@ function HowItWorksSection() {
   return (
     <section className="how-it-works" id="how-it-works">
       <div className="section how-it-works__inner">
-        <h2 className="how-it-works__title">Посмотрите, как это работает</h2>
+        <h2 className="how-it-works__title">See how it works</h2>
 
-        <div className="how-it-works__steps" aria-label="Этапы процесса">
+        <div className="how-it-works__steps" aria-label="Process steps">
           <span className="how-it-works__chip">
             <img src="/bloc4-1.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" />
-            Чекап здоровья
+            Health checkup
           </span>
           <span className="how-it-works__arrow" aria-hidden="true">
             <img src="/strl2.svg" alt="" loading="lazy" decoding="async" />
@@ -33,10 +33,10 @@ function HowItWorksSection() {
           <span className="how-it-works__chip">
             <img src="/bloc4-2.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" />
             <span className="how-it-works__chip-text how-it-works__chip-text--full">
-              Показатели организма
+              Health metrics
             </span>
             <span className="how-it-works__chip-text how-it-works__chip-text--short">
-              Показатели
+              Metrics
             </span>
           </span>
           <span className="how-it-works__arrow" aria-hidden="true">
@@ -44,14 +44,14 @@ function HowItWorksSection() {
           </span>
           <span className="how-it-works__chip">
             <img src="/bloc4-3.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" />
-            Рацион питания
+            Nutrition plan
           </span>
         </div>
 
         <button
           className="how-it-works__video"
           type="button"
-          aria-label="Смотреть видео"
+          aria-label="Watch video"
           onClick={() => setIsVideoOpen(true)}
         >
           <span className="how-it-works__play" aria-hidden="true">
@@ -62,9 +62,9 @@ function HowItWorksSection() {
         </button>
 
         <div className="how-it-works__meta">
-          <span>60 сек</span>
-          <span>Без регистрации</span>
-          <span>Полная конфиденциальность</span>
+          <span>60 sec</span>
+          <span>No registration</span>
+          <span>Full confidentiality</span>
         </div>
       </div>
 
@@ -73,7 +73,7 @@ function HowItWorksSection() {
           className="how-it-works__modal"
           role="dialog"
           aria-modal="true"
-          aria-label="Видео: как это работает"
+          aria-label="Video: how it works"
           onClick={() => setIsVideoOpen(false)}
         >
           <div className="how-it-works__modal-inner" onClick={(e) => e.stopPropagation()}>
@@ -81,7 +81,7 @@ function HowItWorksSection() {
               <button
                 className="how-it-works__modal-close"
                 type="button"
-                aria-label="Закрыть видео"
+                aria-label="Close video"
                 onClick={() => setIsVideoOpen(false)}
               >
                 ✕
@@ -91,7 +91,7 @@ function HowItWorksSection() {
             <button
               className="how-it-works__modal-close how-it-works__modal-close--floating"
               type="button"
-              aria-label="Закрыть видео"
+              aria-label="Close video"
               onClick={() => setIsVideoOpen(false)}
             >
               ✕
@@ -104,10 +104,10 @@ function HowItWorksSection() {
               <button
                 className="how-it-works__modal-footer-close"
                 type="button"
-                aria-label="Закрыть видео"
+                aria-label="Close video"
                 onClick={() => setIsVideoOpen(false)}
               >
-                Понятно
+                Got it
               </button>
             </div>
           </div>

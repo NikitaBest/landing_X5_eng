@@ -80,25 +80,25 @@ function ScanModal({ isOpen, onClose }: ScanModalProps) {
   }
 
   return (
-    <div className="scan-modal" role="dialog" aria-modal="true" aria-label="Сканирование">
+    <div className="scan-modal" role="dialog" aria-modal="true" aria-label="Scanning">
       <div className="scan-modal__backdrop" onClick={onClose} />
       <div className="scan-modal__card">
-        <button className="scan-modal__close" type="button" onClick={onClose} aria-label="Закрыть">
+        <button className="scan-modal__close" type="button" onClick={onClose} aria-label="Close">
           ×
         </button>
 
         <h3 className="scan-modal__title">
-          Сканирование доступно
+          Scanning is available
           <br />
-          ТОЛЬКО на смартфонах
+          ONLY on smartphones
         </h3>
-        <p className="scan-modal__subtitle">Отсканируйте QR-код камерой телефона</p>
+        <p className="scan-modal__subtitle">Scan the QR code with your phone camera</p>
 
         <div className="scan-modal__qr-wrap">
           <img
             className="scan-modal__qr"
             src={qrDataUrl}
-            alt="QR-код для открытия NutriScan на телефоне"
+            alt="QR code to open NutriScan on your phone"
             loading="lazy"
             decoding="async"
           />
@@ -112,15 +112,15 @@ function ScanModal({ isOpen, onClose }: ScanModalProps) {
           }}
         >
           <img src="/tele.svg" alt="" aria-hidden="true" loading="lazy" decoding="async" />
-          Отправить ссылку
+          Send link
         </button>
 
         <div className="scan-modal__notice-wrap" aria-live="polite" aria-atomic="true">
-          {copyNotice ? <p className="scan-modal__notice">Ссылка скопирована</p> : null}
+          {copyNotice ? <p className="scan-modal__notice">Link copied</p> : null}
         </div>
 
         <button className="scan-modal__text-close" type="button" onClick={onClose}>
-          Закрыть
+          Close
         </button>
       </div>
     </div>

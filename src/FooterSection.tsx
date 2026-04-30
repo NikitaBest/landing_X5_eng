@@ -21,31 +21,31 @@ function FooterSection() {
               </span>
               <span className="footer__name">NutriScan</span>
             </div>
-            <p>Персональный рацион на основе ИИ-анализа вашего организма.</p>
+            <p>Personal nutrition plans based on AI analysis of your body.</p>
           </div>
 
-          <nav className="footer__col" aria-label="Навигация">
-            <h3>Навигация</h3>
-            <a href="#how-it-works">Как работает</a>
-            <a href="#nutritionist">Технология</a>
+          <nav className="footer__col" aria-label="Navigation">
+            <h3>Navigation</h3>
+            <a href="#how-it-works">How it works</a>
+            <a href="#nutritionist">Technology</a>
             <a href="#faq">FAQ</a>
           </nav>
 
           <div className="footer__col">
-            <h3>Документы</h3>
+            <h3>Documents</h3>
             <a
               href="https://docs.google.com/document/d/195F-F1FnvYhJrSAv6yNNh8ZR10khf6tpu-MWxeL9st0/edit?tab=t.0"
               target="_blank"
               rel="noreferrer"
             >
-              Политика конфиденциальности
+              Privacy Policy
             </a>
             <a
               href="https://docs.google.com/document/d/1TOT0pCYPori4p4MS2s5xxgu9e_DGkbw612-G5HDkIjM/edit?tab=t.0"
               target="_blank"
               rel="noreferrer"
             >
-              Условия использования
+              Terms of Use
             </a>
           </div>
 
@@ -59,9 +59,9 @@ function FooterSection() {
         </div>
 
         <div className="footer__bottom">
-          <span>© 2026 МобилМед. ИИ. Все права защищены.</span>
+          <span>© 2026 MobileMed.AI. All rights reserved.</span>
           <span>
-            Nutriscan, разработано в{' '}
+            NutriScan, developed by{' '}
             <a href="https://mobilemed.ai/" target="_blank" rel="noreferrer">
               MobileMed.AI
             </a>

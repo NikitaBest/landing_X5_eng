@@ -92,7 +92,7 @@ function FloatingScanCta({ onOpenScan, isScanModalOpen }: FloatingScanCtaProps) 
           onClick={onOpenScan}
           startIcon={<img src="/Iconscan.svg" alt="" aria-hidden="true" />}
         >
-          Пройти чекап
+          Start checkup
         </Button>
       </div>
     </div>
