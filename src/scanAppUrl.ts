@@ -1,5 +1,5 @@
-/** Публичная ссылка на веб-приложение сканирования. */
-export const SCAN_APP_URL = 'https://app.scan.mobilemed.ai'
+/** Public URL of the scan web app (QR + deep links). */
+export const SCAN_APP_URL = 'https://retail-app.mobilemed.ai'
 
 export function buildScanAppUrl(authId: string): string {
   if (!authId) {

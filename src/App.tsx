@@ -21,6 +21,8 @@ import {
 
 const PHONE_MEDIA_QUERY = '(max-width: 767px)'
 const REF_LINK_UTM_PREFIX = 'ref_link_landing_'
+/** Passed to POST /auth/login → JWT claim Locale (API: ru | en). */
+const LANDING_LOGIN_LOCALE = 'en'
 
 function isPhoneClient() {
   if (typeof window === 'undefined') {
@@ -81,7 +83,11 @@ function App() {
           headers: {
             'Content-Type': 'application/json',
           },
-          body: JSON.stringify({ id: authIdForLogin || null, utm: utmLabel }),
+          body: JSON.stringify({
+            id: authIdForLogin || null,
+            utm: utmLabel,
+            locale: LANDING_LOGIN_LOCALE,
+          }),
         })
 
         if (!response.ok) {
